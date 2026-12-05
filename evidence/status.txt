@@ -1,0 +1,17 @@
+Observed evidence — December 5, 2026
+
+1. Connect & API key: Pass
+   Authenticated retrieve request.
+2. Save & job result: Pass
+   Original job completed; this alone does not establish active recall.
+3. Fresh-session recall: Pass
+   New Python process; active Atlas preference produced bullet points.
+4. Preference correction: Pass
+   Recovered through the offered version-bound source-review restate flow and an explicit replacement statement. A later fresh process retrieved the current paragraph record with no visibility hold and generated a paragraph. Initial failure and intermediate holds retained below.
+5. Fallback & visibility: Pass
+   Nine labelled client-side simulations; the observed live visibility hold is recorded separately in the correction evidence. No live transport outage claimed.
+
+47 local tests pass, including a localhost HTTP contract fixture.
+Task 5 has nine offline simulations plus the observed live visibility hold.
+The automatic first run failed Task 4. Overall Pass includes the documented review/restatement recovery and later fresh recall.
+See results.json for exact jobs, records, review, and fresh-session responses.
