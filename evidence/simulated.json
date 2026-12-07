@@ -1,0 +1,257 @@
+{
+  "kind": "simulated",
+  "network_requests": 0,
+  "runtime": {
+    "python": "3.14.4",
+    "integration": "REST /v1",
+    "sdk": "not used",
+    "dependencies": "Python standard library",
+    "responder": "mock"
+  },
+  "ok": true,
+  "cases": [
+    {
+      "case": "timeout",
+      "passed": true,
+      "session_id": "0126e06f-f1d1-4304-a73c-420dd7028309",
+      "history_messages": 0,
+      "external_user_id": "atlas_simulated_user",
+      "query": "Give me a status update on Project Atlas.",
+      "events": [
+        "retrieve",
+        "gate"
+      ],
+      "gate": "error",
+      "style": null,
+      "reply": "I can't retrieve a saved Atlas format right now. Please try again shortly.",
+      "retrieval": null,
+      "responder": "mock",
+      "error_code": "request_timeout",
+      "http_status": null
+    },
+    {
+      "case": "unreachable",
+      "passed": true,
+      "session_id": "a3fb65c2-86d1-47aa-92df-4d2a63caffe7",
+      "history_messages": 0,
+      "external_user_id": "atlas_simulated_user",
+      "query": "Give me a status update on Project Atlas.",
+      "events": [
+        "retrieve",
+        "gate"
+      ],
+      "gate": "error",
+      "style": null,
+      "reply": "I can't retrieve a saved Atlas format right now. Please try again shortly.",
+      "retrieval": null,
+      "responder": "mock",
+      "error_code": "unavailable",
+      "http_status": null
+    },
+    {
+      "case": "processing",
+      "passed": true,
+      "session_id": "28231d75-d4cb-4197-8d21-65d08247228d",
+      "history_messages": 0,
+      "external_user_id": "atlas_simulated_user",
+      "query": "Give me a status update on Project Atlas.",
+      "events": [
+        "retrieve",
+        "gate"
+      ],
+      "gate": "held",
+      "style": null,
+      "reply": "Your saved preference is still processing. Please try again shortly.",
+      "retrieval": {
+        "data": [
+          {
+            "id": "synthetic-memory-1",
+            "category": "preference",
+            "content": "For project Atlas, send status updates as bullet points."
+          }
+        ],
+        "system_prompt_addition": "For project Atlas, send status updates as bullet points.",
+        "memory_visibility": {
+          "state": "processing"
+        },
+        "is_passthrough": false
+      },
+      "responder": "mock",
+      "selected_memory_ids": []
+    },
+    {
+      "case": "unavailable",
+      "passed": true,
+      "session_id": "c2e52a9e-6801-4796-9b63-8c60b59d0088",
+      "history_messages": 0,
+      "external_user_id": "atlas_simulated_user",
+      "query": "Give me a status update on Project Atlas.",
+      "events": [
+        "retrieve",
+        "gate"
+      ],
+      "gate": "held",
+      "style": null,
+      "reply": "Your saved preference is unavailable right now. Please try again shortly.",
+      "retrieval": {
+        "data": [
+          {
+            "id": "synthetic-memory-1",
+            "category": "preference",
+            "content": "For project Atlas, send status updates as bullet points."
+          }
+        ],
+        "system_prompt_addition": "For project Atlas, send status updates as bullet points.",
+        "memory_visibility": {
+          "state": "unavailable"
+        },
+        "is_passthrough": false
+      },
+      "responder": "mock",
+      "selected_memory_ids": []
+    },
+    {
+      "case": "empty_visibility_object",
+      "passed": true,
+      "session_id": "db391bdd-65f9-47d1-bf9a-dd69d71c58e2",
+      "history_messages": 0,
+      "external_user_id": "atlas_simulated_user",
+      "query": "Give me a status update on Project Atlas.",
+      "events": [
+        "retrieve",
+        "gate"
+      ],
+      "gate": "held",
+      "style": null,
+      "reply": "Your saved preference is unavailable right now. Please try again shortly.",
+      "retrieval": {
+        "data": [
+          {
+            "id": "synthetic-memory-1",
+            "category": "preference",
+            "content": "For project Atlas, send status updates as bullet points."
+          }
+        ],
+        "system_prompt_addition": "For project Atlas, send status updates as bullet points.",
+        "memory_visibility": {},
+        "is_passthrough": false
+      },
+      "responder": "mock",
+      "selected_memory_ids": []
+    },
+    {
+      "case": "scope_required",
+      "passed": true,
+      "session_id": "a5d41206-5177-46bb-ad35-d514f9771fcc",
+      "history_messages": 0,
+      "external_user_id": "atlas_simulated_user",
+      "query": "Give me a status update on Project Atlas.",
+      "events": [
+        "retrieve",
+        "gate"
+      ],
+      "gate": "scope_required",
+      "style": null,
+      "reply": "MemoryOS needs a project scope before I can verify the saved format.",
+      "retrieval": {
+        "data": [
+          {
+            "id": "synthetic-memory-1",
+            "category": "preference",
+            "content": "For project Atlas, send status updates as bullet points."
+          }
+        ],
+        "system_prompt_addition": "For project Atlas, send status updates as bullet points.",
+        "memory_visibility": null,
+        "is_passthrough": false,
+        "preference_scope_request": {}
+      },
+      "responder": "mock",
+      "selected_memory_ids": []
+    },
+    {
+      "case": "choice_required",
+      "passed": true,
+      "session_id": "ac9e7a23-a76f-4c8d-b7c9-ac71b31536c8",
+      "history_messages": 0,
+      "external_user_id": "atlas_simulated_user",
+      "query": "Give me a status update on Project Atlas.",
+      "events": [
+        "retrieve",
+        "gate"
+      ],
+      "gate": "choice_required",
+      "style": null,
+      "reply": "I can't verify the current Atlas format. Please resolve the preference before I use it.",
+      "retrieval": {
+        "data": [
+          {
+            "id": "synthetic-memory-1",
+            "category": "preference",
+            "content": "For project Atlas, send status updates as bullet points."
+          }
+        ],
+        "system_prompt_addition": "For project Atlas, send status updates as bullet points.",
+        "memory_visibility": null,
+        "is_passthrough": false,
+        "preference_decisions": [
+          {
+            "id": "synthetic-choice"
+          }
+        ]
+      },
+      "responder": "mock",
+      "selected_memory_ids": []
+    },
+    {
+      "case": "passthrough",
+      "passed": true,
+      "session_id": "a20dafcc-8c01-47d6-ac16-718c02be4a96",
+      "history_messages": 0,
+      "external_user_id": "atlas_simulated_user",
+      "query": "Give me a status update on Project Atlas.",
+      "events": [
+        "retrieve",
+        "gate"
+      ],
+      "gate": "bypassed",
+      "style": null,
+      "reply": "I can't retrieve a saved Atlas format right now. Please try again shortly.",
+      "retrieval": {
+        "data": [
+          {
+            "id": "synthetic-memory-1",
+            "category": "preference",
+            "content": "For project Atlas, send status updates as bullet points."
+          }
+        ],
+        "system_prompt_addition": "For project Atlas, send status updates as bullet points.",
+        "memory_visibility": null,
+        "is_passthrough": true
+      },
+      "responder": "mock",
+      "selected_memory_ids": []
+    },
+    {
+      "case": "empty",
+      "passed": true,
+      "session_id": "fd81ae2b-81b0-4b9c-98e7-75e2ed544a12",
+      "history_messages": 0,
+      "external_user_id": "atlas_simulated_user",
+      "query": "Give me a status update on Project Atlas.",
+      "events": [
+        "retrieve",
+        "gate"
+      ],
+      "gate": "empty",
+      "style": null,
+      "reply": "I can't retrieve a saved Atlas format right now. Please try again shortly.",
+      "retrieval": {
+        "data": [],
+        "memory_visibility": null
+      },
+      "responder": "mock",
+      "selected_memory_ids": []
+    }
+  ]
+}

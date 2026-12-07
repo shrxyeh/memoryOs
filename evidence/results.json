@@ -1,0 +1,503 @@
+{
+  "kind": "observed_live_run_with_labelled_simulations",
+  "started_at": "2026-12-05T17:49:55.381844+00:00",
+  "runtime": {
+    "python": "3.14.4",
+    "integration": "REST /v1",
+    "sdk": "not used",
+    "dependencies": "Python standard library",
+    "responder": "mock"
+  },
+  "external_user_id": "atlas_test_user_01",
+  "run_id": "atlas-assignment-01",
+  "all_tasks_pass": true,
+  "steps": [
+    {
+      "task": 1,
+      "name": "Connect & API key",
+      "status": "Pass",
+      "detail": "Authenticated retrieve request."
+    },
+    {
+      "task": 2,
+      "name": "Save & job result",
+      "status": "Pass",
+      "detail": "Original job completed; this alone does not establish active recall."
+    },
+    {
+      "task": 3,
+      "name": "Fresh-session recall",
+      "status": "Pass",
+      "detail": "New Python process; active Atlas preference produced bullet points."
+    },
+    {
+      "task": 4,
+      "name": "Preference correction",
+      "status": "Pass",
+      "detail": "Recovered through the offered version-bound source-review restate flow and an explicit replacement statement. A later fresh process retrieved the current paragraph record with no visibility hold and generated a paragraph. Initial failure and intermediate holds retained below."
+    },
+    {
+      "task": 5,
+      "name": "Fallback & visibility",
+      "status": "Pass",
+      "detail": "Nine labelled client-side simulations; the observed live visibility hold is recorded separately in the correction evidence. No live transport outage claimed."
+    }
+  ],
+  "evidence_note": "Selected fields from actual JSON output; verbose extraction/provenance internals omitted. Original attempts and unsuccessful outcomes retained. No keys or request headers included.",
+  "connection": {
+    "ok": true,
+    "request_id": "ae18e04f-d659-4f21-a06b-6c1c8f34124f"
+  },
+  "initial_save": {
+    "admission": {
+      "external_user_id": "atlas_test_user_01",
+      "run_id": "atlas-assignment-01",
+      "api_url": "https://api.memoryo.dev",
+      "style": "bullets",
+      "statement": "For project Atlas, send status updates as bullet points.",
+      "idempotency_key": "40587200-db98-5b4a-bd8e-9439c48c9895",
+      "conversation_id": "atlas-assignment-01-bullets",
+      "receipt": {
+        "job_id": "66840155-fe62-4831-858e-2be43af98f30",
+        "status": "queued",
+        "blocked_reason": null,
+        "retry_after_seconds": null,
+        "budget_remaining_pct": 1.0,
+        "processing_eta_seconds": null,
+        "processing_status": "normal",
+        "proposal_ids": [],
+        "request_id": "14aa7dba-a7d6-4ee6-87d2-9ef5744e3e89",
+        "timestamp": "2026-12-05T17:49:57.002000Z"
+      }
+    },
+    "job": {
+      "job_id": "66840155-fe62-4831-858e-2be43af98f30",
+      "status": "completed",
+      "memories_created": 1,
+      "created_memory_ids": [
+        "2cbf51b5-5fe7-4e17-a36e-714ee5afb5df"
+      ],
+      "pending_candidates_buffered": 0,
+      "pending_candidates_promoted": 0,
+      "created_at": "2026-12-05T17:49:56.782760Z",
+      "completed_at": "2026-12-05T17:50:05.923302Z",
+      "error": null,
+      "error_summary": null,
+      "model_marked_nothing_to_extract": false
+    },
+    "recall": {
+      "kind": "live",
+      "ok": true,
+      "session_id": "a7bfb80f-7d0a-4951-a089-c56412ca5c17",
+      "history_messages": 0,
+      "external_user_id": "atlas_test_user_01",
+      "query": "Give me a status update on Project Atlas.",
+      "events": [
+        "retrieve",
+        "gate",
+        "generate"
+      ],
+      "gate": "available",
+      "style": "bullets",
+      "reply": "- The import endpoint is implemented.\n- Integration tests are in progress.\n- No blockers are reported.",
+      "selected_memory_ids": [
+        "2cbf51b5-5fe7-4e17-a36e-714ee5afb5df"
+      ],
+      "assertion": {
+        "expected_style": "bullets",
+        "actual_style": "bullets"
+      },
+      "retrieval": {
+        "request_id": "3f902b86-27ee-4d4d-a820-c79c2793bc71",
+        "retrieval_id": "535b799c-ba82-4ed7-9fb9-1e9df2904177",
+        "timestamp": "2026-12-05T17:50:10.463075Z",
+        "cached": false,
+        "memory_visibility": null,
+        "preference_scope_request": null,
+        "preference_decisions": [],
+        "clarification": null,
+        "clarification_question": null,
+        "source_reviews": [],
+        "preference_reviews": [],
+        "is_degraded": false,
+        "is_passthrough": false,
+        "system_prompt_addition": "What you know about this user:\n- For project Atlas, send status updates as bullet points.",
+        "data": [
+          {
+            "id": "2cbf51b5-5fe7-4e17-a36e-714ee5afb5df",
+            "content": "For project Atlas, send status updates as bullet points.",
+            "category": "preference",
+            "source_event_id": "7e234ad3-b92d-4932-9eae-91da64d67084"
+          }
+        ]
+      }
+    }
+  },
+  "correction_attempts": [
+    {
+      "path": "Exact assignment sentence; follow-up user update",
+      "outcome": "Fail: retrieved bullets instead of paragraph",
+      "admission": {
+        "external_user_id": "atlas_test_user_01",
+        "run_id": "atlas-assignment-01",
+        "api_url": "https://api.memoryo.dev",
+        "style": "paragraph",
+        "statement": "For project Atlas, use a short paragraph.",
+        "idempotency_key": "dd899034-d240-5523-ab5c-6aa3c6e28b4e",
+        "conversation_id": "atlas-assignment-01-paragraph",
+        "receipt": {
+          "job_id": "fce05d3c-f823-4707-9dc3-475fa0fd9fcc",
+          "status": "queued",
+          "blocked_reason": null,
+          "retry_after_seconds": null,
+          "budget_remaining_pct": 0.9998,
+          "processing_eta_seconds": null,
+          "processing_status": "normal",
+          "proposal_ids": [],
+          "request_id": "b1fa2889-b407-45fb-8dfa-7201d97336f9",
+          "timestamp": "2026-12-05T17:50:11.442838Z"
+        }
+      },
+      "job": {
+        "job_id": "fce05d3c-f823-4707-9dc3-475fa0fd9fcc",
+        "status": "completed",
+        "memories_created": 0,
+        "created_memory_ids": [],
+        "pending_candidates_buffered": 0,
+        "pending_candidates_promoted": 0,
+        "created_at": "2026-12-05T17:50:11.310297Z",
+        "completed_at": "2026-12-05T17:50:16.602486Z",
+        "error": null,
+        "error_summary": null,
+        "model_marked_nothing_to_extract": true
+      },
+      "recall": {
+        "kind": "live",
+        "ok": false,
+        "session_id": "a4864ca0-9029-496a-96ac-0c12d8c45991",
+        "history_messages": 0,
+        "external_user_id": "atlas_test_user_01",
+        "query": "Give me a status update on Project Atlas.",
+        "events": [
+          "retrieve",
+          "gate",
+          "generate"
+        ],
+        "gate": "available",
+        "style": "bullets",
+        "reply": "- The import endpoint is implemented.\n- Integration tests are in progress.\n- No blockers are reported.",
+        "selected_memory_ids": [
+          "2cbf51b5-5fe7-4e17-a36e-714ee5afb5df"
+        ],
+        "assertion": {
+          "expected_style": "paragraph",
+          "actual_style": "bullets"
+        },
+        "retrieval": {
+          "request_id": "0bbfb0b5-1b62-4b72-8146-add18bd24faa",
+          "retrieval_id": "7b4ccbaf-ba37-4354-8496-b8d53abbb14d",
+          "timestamp": "2026-12-05T17:50:18.823721Z",
+          "cached": false,
+          "memory_visibility": null,
+          "preference_scope_request": null,
+          "preference_decisions": [],
+          "clarification": null,
+          "clarification_question": null,
+          "source_reviews": [],
+          "preference_reviews": [],
+          "is_degraded": false,
+          "is_passthrough": false,
+          "system_prompt_addition": "What you know about this user:\n- For project Atlas, send status updates as bullet points.",
+          "data": [
+            {
+              "id": "2cbf51b5-5fe7-4e17-a36e-714ee5afb5df",
+              "content": "For project Atlas, send status updates as bullet points.",
+              "category": "preference",
+              "source_event_id": "7e234ad3-b92d-4932-9eae-91da64d67084"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "path": "Explicit ongoing preference; follow-up user update",
+      "outcome": "Blocked: live unavailable hold and source-review card",
+      "admission": {
+        "external_user_id": "atlas_test_user_01",
+        "run_id": "atlas-assignment-01",
+        "api_url": "https://api.memoryo.dev",
+        "style": "paragraph",
+        "statement": "For all future Project Atlas status updates, I prefer a short paragraph.",
+        "idempotency_key": "3f64c7b1-22e7-5659-90af-7f81015224c5",
+        "conversation_id": "atlas-assignment-01-paragraph-restated",
+        "receipt": {
+          "job_id": "c2b4fc7b-5d7e-42ba-be03-29c9e36fc63c",
+          "status": "queued",
+          "blocked_reason": null,
+          "retry_after_seconds": null,
+          "budget_remaining_pct": 0.9996,
+          "processing_eta_seconds": null,
+          "processing_status": "normal",
+          "proposal_ids": [],
+          "request_id": "7e427740-5b8e-4c73-bd70-e1954d88181b",
+          "timestamp": "2026-12-05T17:51:10.117373Z"
+        }
+      },
+      "job": {
+        "job_id": "c2b4fc7b-5d7e-42ba-be03-29c9e36fc63c",
+        "status": "completed",
+        "memories_created": 0,
+        "created_memory_ids": [],
+        "pending_candidates_buffered": 1,
+        "pending_candidates_promoted": 0,
+        "created_at": "2026-12-05T17:51:10.003187Z",
+        "completed_at": "2026-12-05T17:51:15.869481Z",
+        "error": null,
+        "error_summary": null,
+        "model_marked_nothing_to_extract": false
+      },
+      "recall": {
+        "kind": "live",
+        "ok": false,
+        "session_id": "8e4eb2bd-e440-463b-bcd7-8a3a167aed4c",
+        "history_messages": 0,
+        "external_user_id": "atlas_test_user_01",
+        "query": "Give me a status update on Project Atlas.",
+        "events": [
+          "retrieve",
+          "gate"
+        ],
+        "gate": "held",
+        "style": null,
+        "reply": "Your saved preference is unavailable right now. Please try again shortly.",
+        "selected_memory_ids": [],
+        "assertion": {
+          "expected_style": "paragraph",
+          "actual_style": null
+        },
+        "retrieval": {
+          "request_id": "8862e011-1440-470c-b6c1-12f6a177966b",
+          "retrieval_id": "c6c94dbe-a1e5-4e79-a66c-2ca54f9f8798",
+          "timestamp": "2026-12-05T17:51:58.898297Z",
+          "cached": false,
+          "memory_visibility": {
+            "state": "unavailable",
+            "scope": "affected_context"
+          },
+          "preference_scope_request": null,
+          "preference_decisions": [],
+          "clarification": null,
+          "clarification_question": null,
+          "source_reviews": [
+            {
+              "id": "c4bc444d-c98f-4c62-b7a2-df673aa03e7f",
+              "version": "6b1e8dc7eb11cc6972ab665c51499c75f6d192e4b748b89e1a4e4a63040a215d",
+              "kind": "restate_source",
+              "question": "Should the stored memory remain current, or what should be remembered instead?",
+              "target_memory_id": "2cbf51b5-5fe7-4e17-a36e-714ee5afb5df",
+              "current_memory_content": "For project Atlas, send status updates as bullet points.",
+              "actions": [
+                "keep_current",
+                "restate",
+                "dismiss"
+              ],
+              "expires_at": "2026-12-12T17:51:10.003187Z"
+            }
+          ],
+          "preference_reviews": [],
+          "is_degraded": true,
+          "is_passthrough": false,
+          "system_prompt_addition": "MemoryOS has withheld affected context while an update is not yet resolved safely. Do not present a withheld stored value as current. This status is not a request for user clarification.",
+          "data": []
+        }
+      }
+    },
+    {
+      "path": "Source review restate action, then explicit replacement statement",
+      "outcome": "Pass on later current retrieval; immediately after job completion the context was still held.",
+      "review_decision": {
+        "kind": "live",
+        "decision": {
+          "review_id": "c4bc444d-c98f-4c62-b7a2-df673aa03e7f",
+          "resolved": false,
+          "action": "restate",
+          "next_step": "add_memory"
+        },
+        "ok": false,
+        "next_step": "add_memory",
+        "note": "An accepted review action does not establish successful correction; retrieve again."
+      },
+      "admission": {
+        "external_user_id": "atlas_test_user_01",
+        "run_id": "atlas-assignment-01",
+        "api_url": "https://api.memoryo.dev",
+        "style": "paragraph",
+        "statement": "I want to replace my saved preference for Project Atlas status updates. For project Atlas, use a short paragraph.",
+        "idempotency_key": "b2e88897-50a7-5432-9990-32399cdca7b4",
+        "conversation_id": "atlas-assignment-01-paragraph-reviewed",
+        "receipt": {
+          "job_id": "6f2617fa-7776-4c62-9500-a5b06102575e",
+          "status": "queued",
+          "blocked_reason": null,
+          "retry_after_seconds": null,
+          "budget_remaining_pct": 0.9994,
+          "processing_eta_seconds": null,
+          "processing_status": "normal",
+          "proposal_ids": [],
+          "request_id": "0ffa9137-ab45-4da3-81cf-fb1ac20cc7d0",
+          "timestamp": "2026-12-05T17:53:49.825361Z"
+        }
+      },
+      "job": {
+        "job_id": "6f2617fa-7776-4c62-9500-a5b06102575e",
+        "status": "completed",
+        "memories_created": 1,
+        "created_memory_ids": [
+          "115ba469-18ed-4024-99da-b4ade4bc6f92"
+        ],
+        "pending_candidates_buffered": 0,
+        "pending_candidates_promoted": 0,
+        "created_at": "2026-12-05T17:53:49.700333Z",
+        "completed_at": "2026-12-05T17:53:54.186615Z",
+        "error": null,
+        "error_summary": null,
+        "model_marked_nothing_to_extract": false
+      },
+      "recall": {
+        "kind": "live",
+        "ok": false,
+        "session_id": "122194c6-8d9f-4eb0-80ec-6a441a021993",
+        "history_messages": 0,
+        "external_user_id": "atlas_test_user_01",
+        "query": "Give me a status update on Project Atlas.",
+        "events": [
+          "retrieve",
+          "gate"
+        ],
+        "gate": "held",
+        "style": null,
+        "reply": "Your saved preference is unavailable right now. Please try again shortly.",
+        "selected_memory_ids": [],
+        "assertion": {
+          "expected_style": "paragraph",
+          "actual_style": null
+        },
+        "retrieval": {
+          "request_id": "21315e5b-9e9c-4fc2-81b5-efbbc5cb5500",
+          "retrieval_id": "37862bc2-875c-445c-b675-5254eced7c1c",
+          "timestamp": "2026-12-05T17:54:05.481068Z",
+          "cached": false,
+          "memory_visibility": {
+            "state": "unavailable",
+            "scope": "affected_context"
+          },
+          "preference_scope_request": null,
+          "preference_decisions": [],
+          "clarification": null,
+          "clarification_question": null,
+          "source_reviews": [],
+          "preference_reviews": [],
+          "is_degraded": true,
+          "is_passthrough": false,
+          "system_prompt_addition": "MemoryOS has withheld affected context while an update is not yet resolved safely. Do not present a withheld stored value as current. This status is not a request for user clarification.",
+          "data": []
+        }
+      },
+      "final_recall": {
+        "session_id": "81d802b2-a4e1-449a-aaa1-237e668649dd",
+        "history_messages": 0,
+        "external_user_id": "atlas_test_user_01",
+        "query": "Give me a status update on Project Atlas.",
+        "events": [
+          "retrieve",
+          "gate",
+          "generate"
+        ],
+        "gate": "available",
+        "style": "paragraph",
+        "reply": "The import endpoint is implemented. Integration tests are in progress. No blockers are reported.",
+        "responder": "mock",
+        "selected_memory_ids": [
+          "115ba469-18ed-4024-99da-b4ade4bc6f92"
+        ],
+        "kind": "live",
+        "ok": true,
+        "assertion": {
+          "expected_style": "paragraph",
+          "actual_style": "paragraph"
+        },
+        "retrieval": {
+          "request_id": "7e6e4ef7-7f58-4d9c-8907-733d6b9f8267",
+          "retrieval_id": "5ad86126-643d-4fb6-8599-fb2573ed06b7",
+          "timestamp": "2026-12-05T17:59:24.259236Z",
+          "cached": false,
+          "memory_visibility": null,
+          "preference_scope_request": null,
+          "preference_decisions": [],
+          "clarification": null,
+          "clarification_question": null,
+          "source_reviews": [],
+          "preference_reviews": [],
+          "is_degraded": false,
+          "is_passthrough": false,
+          "system_prompt_addition": "What you know about this user:\n- I want to replace my saved preference for Project Atlas status updates. For project Atlas, use a short paragraph.",
+          "data": [
+            {
+              "id": "115ba469-18ed-4024-99da-b4ade4bc6f92",
+              "content": "I want to replace my saved preference for Project Atlas status updates. For project Atlas, use a short paragraph.",
+              "category": "preference",
+              "source_event_id": "5653410f-0311-46c0-90ec-d459d6f3a991"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "simulated_failure_evidence": "simulated.json",
+  "history_diagnostics": [
+    {
+      "kind": "live_history_diagnostic_not_current_context",
+      "memory_id": "2cbf51b5-5fe7-4e17-a36e-714ee5afb5df",
+      "response": {
+        "data": [
+          {
+            "version_number": 1,
+            "content": "For project Atlas, send status updates as bullet points.",
+            "change_type": "created",
+            "change_reason": "Extracted from conversation",
+            "created_at": "2026-12-05T17:49:57.194995Z"
+          },
+          {
+            "version_number": 2,
+            "content": "For project Atlas, send status updates as bullet points.",
+            "change_type": "conflict_update",
+            "change_reason": "Superseded by: I want to replace my saved preference for Project Atlas status updates. For project Atlas, use a sho",
+            "created_at": "2026-12-05T17:53:49.908350Z"
+          }
+        ],
+        "request_id": "58b208b8-bc82-488e-8ddb-236a9d62994b",
+        "timestamp": "2026-12-05T17:58:08.004526Z"
+      }
+    },
+    {
+      "kind": "live_history_diagnostic_not_current_context",
+      "memory_id": "115ba469-18ed-4024-99da-b4ade4bc6f92",
+      "response": {
+        "data": [
+          {
+            "version_number": 1,
+            "content": "I want to replace my saved preference for Project Atlas status updates. For project Atlas, use a short paragraph.",
+            "change_type": "created",
+            "change_reason": "Extracted from conversation",
+            "created_at": "2026-12-05T17:53:49.908350Z"
+          }
+        ],
+        "request_id": "9a403818-5d49-43f5-820c-685021217a05",
+        "timestamp": "2026-12-05T17:58:08.451962Z"
+      }
+    }
+  ],
+  "history_note": "The old memory history records conflict_update/supersession. History was diagnostic only; successful correction is established by the later current read with memory_visibility null, not by history.",
+  "final_current_read_at": "2026-12-05T17:59:24.259236Z",
+  "assessment_scope": "Original five-task Markdown brief, with eventual correction recovery. The broader nine-row submission form is mapped separately in README.md; the first correction read failed and three additional scenarios were not attempted."
+}
